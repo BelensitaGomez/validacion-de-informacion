@@ -1,0 +1,143 @@
+:root {
+  --lila-principal: #c8b6ff;
+  --lila-oscuro: #b197fc;
+  --lila-suave: #f3efff;
+  --rosa-pastel: #ffd6ff;
+  --error: #c77dff;
+  --texto: #4a4a68;
+}
+
+body {
+  margin: 0;
+  padding: 30px;
+  background: linear-gradient(135deg, #f3efff, #e7dcff);
+  font-family: 'Poppins', sans-serif;
+  color: var(--texto);
+}
+
+.card {
+  max-width: 520px;
+  margin: 0 auto;
+  background: #ffffff;
+  border-radius: 20px;
+  padding: 28px;
+  box-shadow: 0 15px 40px rgba(177, 151, 252, 0.25);
+  border: 2px solid var(--lila-principal);
+}
+
+h1 {
+  font-family: 'Playfair Display', serif;
+  text-align: center;
+  color: var(--lila-oscuro);
+  margin-bottom: 5px;
+}
+
+.muted {
+  text-align: center;
+  color: #7b6d9d;
+  font-size: 0.9rem;
+}
+
+label {
+  display: block;
+  margin: 14px 0;
+  font-weight: 500;
+}
+
+input {
+  width: 100%;
+  padding: 11px;
+  margin-top: 6px;
+  border: 2px solid #e0d4ff;
+  border-radius: 14px;
+  background-color: var(--lila-suave);
+  transition: all 0.3s ease;
+  font-family: 'Poppins', sans-serif;
+}
+
+input:focus {
+  outline: none;
+  border-color: var(--lila-oscuro);
+  box-shadow: 0 0 0 3px rgba(177, 151, 252, 0.2);
+  background-color: #ffffff;
+}
+
+button {
+  margin-top: 18px;
+  width: 100%;
+  padding: 14px;
+  border: none;
+  border-radius: 16px;
+  background: linear-gradient(135deg, var(--lila-principal), var(--rosa-pastel));
+  color: #4a3f70;
+  font-weight: 600;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(177, 151, 252, 0.4);
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.error {
+  display: block;
+  color: var(--error);
+  font-size: 0.85rem;
+  margin-top: 4px;
+  min-height: 18px;
+}
+
+.checkbox {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  margin-top: 12px;
+}
+
+.checkbox input {
+  width: auto;
+}
+
+.status {
+  margin-top: 16px;
+  padding: 12px;
+  border-radius: 14px;
+  background: var(--lila-suave);
+  text-align: center;
+  font-weight: 500;
+  border: 1px solid var(--lila-principal);
+}
+
+.honeypot {
+  position: absolute;
+  left: -9999px;
+}
+
+.captcha {
+  margin-top: 14px;
+  padding: 14px;
+  border: 2px dashed var(--lila-principal);
+  border-radius: 16px;
+  background: #faf7ff;
+}
+
+.row {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.pill {
+  padding: 8px 14px;
+  background: var(--lila-principal);
+  border-radius: 999px;
+  font-weight: 500;
+  color: #4a3f70;
+}
